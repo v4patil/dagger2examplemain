@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "me.amitshekhar.dagger.learning.app-mergeDebugResources-31:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\VIBHOR BRO\\.gradle\\caches\\8.10.2\\transforms\\ec30396a6772b251c06be1b40abd76f9\\transformed\\material-1.12.0\\res\\values-h320dp-port-v13\\values-h320dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "63",
+                        "endOffsets": "114"
+                    }
+                }
+            ]
+        }
+    ]
+}
